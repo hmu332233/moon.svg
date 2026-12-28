@@ -36,6 +36,9 @@ Use it in many situations, including the moon's phase on the date of birth and t
 
 ## Usage
 
+For a 300 × 300 PNG, use `https://moon-svg.minung.dev/moon.png?size=300`.
+The PNG endpoint accepts integer sizes from 1 to 2048 pixels and defaults to 250.
+
 **HTML Example**
 
 ```html
