@@ -7,7 +7,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint .",
     "lint-staged": "lint-staged",
     "prettier": "prettier --write ./pages ./components ./hooks ./server ./utils",
     "contributors:add": "all-contributors add",
@@ -17,24 +17,24 @@
     "@resvg/resvg-js": "^2.1.0",
     "astronomy-bundle": "^7.5.5",
     "classnames": "^2.3.2",
-    "next": "12.3.0",
-    "react": "18.2.0",
-    "react-dom": "18.2.0",
-    "react-hook-form": "^7.39.4"
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-hook-form": "7.94.0"
   },
   "devDependencies": {
     "@types/node": "18.7.18",
-    "@types/react": "18.0.20",
+    "@types/react": "19.3.4",
     "all-contributors-cli": "^6.20.4",
     "autoprefixer": "^10.4.11",
     "daisyui": "^2.28.0",
-    "eslint": "8.23.1",
-    "eslint-config-next": "12.3.0",
+    "eslint": "10.17.0",
+    "eslint-config-next": "16.5.3",
     "husky": "^8.0.1",
     "lint-staged": "^13.0.3",
     "postcss": "^8.4.16",
     "prettier": "^2.7.1",
     "tailwindcss": "^3.1.8",
-    "typescript": "4.8.3"
+    "typescript": "5.9.3"
   }
 }
