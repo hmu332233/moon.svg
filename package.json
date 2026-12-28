@@ -9,9 +9,7 @@
     "start": "next start",
     "lint": "eslint .",
     "lint-staged": "lint-staged",
-    "prettier": "prettier --write ./pages ./components ./hooks ./server ./utils",
-    "contributors:add": "all-contributors add",
-    "contributors:generate": "all-contributors generate"
+    "prettier": "prettier --write ./pages ./components ./hooks ./server ./utils"
   },
   "dependencies": {
     "@resvg/resvg-js": "^2.1.0",
@@ -25,7 +23,6 @@
   "devDependencies": {
     "@types/node": "18.7.18",
     "@types/react": "19.3.4",
-    "all-contributors-cli": "^6.20.4",
     "autoprefixer": "^10.4.11",
     "daisyui": "^2.28.0",
     "eslint": "10.17.0",
