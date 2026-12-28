@@ -3,7 +3,6 @@ import { useState } from 'react';
 import { objectToQueryString } from 'utils/string';
 
 import CopyModal from 'components/CopyModal';
-import Hits from 'components/Hits';
 import OgTags from 'components/OgTags';
 import MoonForm from 'components/MoonForm';
 
@@ -34,7 +33,6 @@ function Home() {
     <FormProvider>
       <OgTags />
       <p>SVG showing the Moon Phase for today.</p>
-      <Hits />
       <a>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={svgUrl} alt="moon.svg" />
